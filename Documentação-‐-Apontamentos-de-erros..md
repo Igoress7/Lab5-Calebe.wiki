@@ -51,7 +51,26 @@ Tipo de defeito: omissão<br>
 
 Erro 5.
 =================================
-![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/3c6fc326-ac9c-4d2d-bbbe-b1a2f562b71c)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/3c6fc326-ac9c-4d2d-bbbe-b1a2f562b71c)<br>
+Criticidade: Alta<br>
+Tipo de defeito: inconsistência<br>
+-O protótipo não condiz com a realidade do projeto;<br><br>
+
+Criticidade: média<br>
+Tipo de defeito: omissão<br>
+-<<ConcreteAggregate>> deveria conter uma verificação de saldo;<br><br>
+
+Criticidade: Alta;<br>
+Tipo de defeito: Ambiguidade;<br>
+-Pode ter mais de uma quantidade?<br><br>
+
+Criticidade: média;<br>
+Tipo de Defeito: ambiguidade<br>
+-Uma única nota mas, quantidade ou valor?<br><br>
+
+Criticidade: média;<br>
+Tipo de Defeito: ambiguidade<br>
+-Uma única nota mas, quantidade ou valor?<br><br>
 
 Erro 6.
 =================================
