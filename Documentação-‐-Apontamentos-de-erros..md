@@ -74,7 +74,15 @@ Tipo de Defeito: ambiguidade<br>
 
 Erro 6.
 =================================
-![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/0a2eb07e-1f31-4036-9f4b-5e3beb3df01a)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/0a2eb07e-1f31-4036-9f4b-5e3beb3df01a)<br>
+Criticidade: média;<br>
+Tipo de Defeito: ambiguidade<br>
+-Uma única nota mas, quantidade ou valor?<br><br>
+
+Criticidade: média<br>
+Tipo de defeito: fato incorreto<br>
+-Não possui validar nota;<br>
+-Diagrama está montado errado;<br><br>
 
 Erro 7.
 =================================
