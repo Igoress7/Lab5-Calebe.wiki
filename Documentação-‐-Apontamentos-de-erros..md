@@ -30,7 +30,7 @@ Tipo de defeito: omissão;<br>
 
 Criticidade: Alta<br>
 Tipo de defeito: omissão<br>
-- Cliente deve fazer a autenticação e colocar a operação.<br><br>
+-Cliente deve fazer a autenticação e colocar a operação.<br><br>
 
 Criticidade: baixa<br>
 Tipo de defeito: omissão<br>
