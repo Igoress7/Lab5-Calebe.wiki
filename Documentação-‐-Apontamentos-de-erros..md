@@ -86,7 +86,15 @@ Tipo de defeito: fato incorreto<br>
 
 Erro 7.
 =================================
-![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/bab1f5dc-6e20-4faa-ae4f-eff6c9bd8ac7)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/bab1f5dc-6e20-4faa-ae4f-eff6c9bd8ac7)<br>
+
+Criticidade: média<br>
+Tipo de defeito: incorreto<br>
+-Diagrama está montado errado;<br><br>
+
+Criticidade: média<br>
+Tipo de defeito: incorreto<br>
+-Diagrama está montado errado;
 
 
 
