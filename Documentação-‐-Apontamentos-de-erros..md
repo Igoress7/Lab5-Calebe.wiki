@@ -38,7 +38,16 @@ Tipo de defeito: omissão<br>
 
 Erro 4.
 =================================
-![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/191e1676-224f-476c-9a99-43a6e5ba40de)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/191e1676-224f-476c-9a99-43a6e5ba40de)<br>
+Criticidade: Alta<br>
+Tipo de defeito: omissão<br>
+-Cliente deve ter saldo na conta;<br>
+-Deve ser autenticado;<br><br>
+
+Criticidade: Alta<br>
+Tipo de defeito: omissão<br>
+-Autenticação;<br>
+-Selecionar operação;<br><br>
 
 Erro 5.
 =================================
