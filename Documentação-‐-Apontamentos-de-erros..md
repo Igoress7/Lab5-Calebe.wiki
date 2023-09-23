@@ -22,10 +22,34 @@ Tipo de defeito: Fato incorreto;<br>
 
 Erro 3.
 =================================
-![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/99148491-7c7d-445e-9804-834bd1c872e3)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/99148491-7c7d-445e-9804-834bd1c872e3)<br>
+Criticidade: Alta<br>
+Tipo de defeito: omissão;<br>
+-Autenticação;<br>
+-Ter saldo suficiente;<br><br>
+
+Criticidade: Alta<br>
+Tipo de defeito: omissão<br>
+- Cliente deve fazer a autenticação e colocar a operação.<br><br>
+
+Criticidade: baixa<br>
+Tipo de defeito: omissão<br>
+-Deixar claro que o bilhete não é emitido.<br><br>
+
+Erro 4.
+=================================
 ![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/191e1676-224f-476c-9a99-43a6e5ba40de)
+
+Erro 5.
+=================================
 ![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/3c6fc326-ac9c-4d2d-bbbe-b1a2f562b71c)
+
+Erro 6.
+=================================
 ![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/0a2eb07e-1f31-4036-9f4b-5e3beb3df01a)
+
+Erro 7.
+=================================
 ![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/bab1f5dc-6e20-4faa-ae4f-eff6c9bd8ac7)
 
 
