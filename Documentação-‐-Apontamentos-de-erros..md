@@ -1,0 +1,13 @@
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/5491ae52-3ced-4bba-add0-9a23738b39d6)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/3fe4319c-f29e-416c-9cf1-2fc6b8178b1b)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/99148491-7c7d-445e-9804-834bd1c872e3)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/191e1676-224f-476c-9a99-43a6e5ba40de)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/3c6fc326-ac9c-4d2d-bbbe-b1a2f562b71c)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/0a2eb07e-1f31-4036-9f4b-5e3beb3df01a)
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/bab1f5dc-6e20-4faa-ae4f-eff6c9bd8ac7)
+
+
+
+
+
+
