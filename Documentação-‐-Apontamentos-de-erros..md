@@ -10,7 +10,15 @@ Erro 2.
 ![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/3fe4319c-f29e-416c-9cf1-2fc6b8178b1b)<br>
 Criticidade: média;<br>
 Tipo de defeito: Ambiguidade;<br>
-É só uma nota (valor) ou uma nota (quantidade)?<br>
+É só uma nota (valor) ou uma nota (quantidade)?<br><br>
+
+Criticidade: Alta<br>
+Tipo de defeito: omissão<br>
+-Cliente deve fazer a autenticação e selecionar a operação de depósito.<br><br>
+
+Criticidade: média<br>
+Tipo de defeito: Fato incorreto;<br>
+-Voltaria para o passo 1.<br><br>
 
 Erro 3.
 =================================
