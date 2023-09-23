@@ -1,5 +1,19 @@
-![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/5491ae52-3ced-4bba-add0-9a23738b39d6)
-![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/3fe4319c-f29e-416c-9cf1-2fc6b8178b1b)
+Erro 1.
+=================================
+
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/5491ae52-3ced-4bba-add0-9a23738b39d6)<br>
+Criticidade: baixa<br>
+Erros de Português<br>
+
+Erro 2.
+=================================
+![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/3fe4319c-f29e-416c-9cf1-2fc6b8178b1b)<br>
+Criticidade: média;<br>
+Tipo de defeito: Ambiguidade;<br>
+É só uma nota (valor) ou uma nota (quantidade)?<br>
+
+Erro 3.
+=================================
 ![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/99148491-7c7d-445e-9804-834bd1c872e3)
 ![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/191e1676-224f-476c-9a99-43a6e5ba40de)
 ![image](https://github.com/Igoress7/Lab5-Calebe/assets/72108170/3c6fc326-ac9c-4d2d-bbbe-b1a2f562b71c)
